@@ -1,0 +1,23 @@
+{
+  "upstream": "https://github.com/google-deepmind/formal-conjectures",
+  "commit": "f7c94ead8e854bbbda427bf4d1238d3a6074a66a",
+  "checks": [
+    {
+      "file": "Erdos1172Lean/Basic.lean",
+      "drop_imports": [
+        "Erdos1172Lean.Defs",
+        "Erdos1172Lean.FCApi"
+      ],
+      "add_imports": [
+        "FormalConjectures.ErdosProblems.«1172»"
+      ],
+      "append": [
+        "example : type_of% @Erdos1172.erdos_rado_binary_instance := @ErdosRadoF.erdos_rado_binary_instance'",
+        "#print axioms ErdosRadoF.erdos_rado_binary_instance'"
+      ],
+      "axioms_of": [
+        "ErdosRadoF.erdos_rado_binary_instance'"
+      ]
+    }
+  ]
+}
